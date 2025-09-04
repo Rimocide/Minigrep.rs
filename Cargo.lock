@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "Book"
+name = "minigrep"
 version = "0.1.0"
